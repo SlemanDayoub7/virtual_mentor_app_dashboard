@@ -1,0 +1,15 @@
+{
+    "app_title": "المرشد الافتراضي",
+    "welcome": "مرحباً بك",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "full_name": "الاسم الكامل",
+    "phone": "رقم الهاتف",
+    "confirm_password": "تأكيد كلمة المرور",
+    "please_enter_email": "يرجى إدخال البريد الإلكتروني",
+    "please_enter_password": "يرجى إدخال كلمة المرور",
+    "password_length_error": "كلمة المرور يجب أن تكون 6 أحرف على الأقل"
+}
